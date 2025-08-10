@@ -112,8 +112,8 @@ float Adafruit_AM2320::readTemperature() {
 */
 /**************************************************************************/
 float Adafruit_AM2320::readTemperatureAvg(int n_measurements, int time_interval) {
-  static float sum = 0;
-  static uint16_t count = 0;
+  static double sum = 0;
+  static uint32_t count = 0;
   static unsigned long previousMillis = 0;
 
   // Guard against invalid parameters. time_interval must be at least 2000ms (2 seconds) as per datasheet.
